@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+mosquitto/passwords
+.env
+.pytest_cache/
+.dist/

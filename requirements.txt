@@ -1,0 +1,7 @@
+tensorflow>=2.16,<3
+numpy>=1.26
+pandas>=2.2
+paho-mqtt>=2.1,<3
+streamlit>=1.40
+amqtt>=0.11      # local development broker only
+pytest>=8        # tests only

@@ -1,0 +1,8 @@
+{
+  "test_engines": 100,
+  "mae_cycles": 11.151325979232787,
+  "rmse_cycles": 14.821754830034884,
+  "baseline_mae_cycles": 35.00188446044922,
+  "rul_cap": 125,
+  "tensorflow": "2.21.0"
+}
